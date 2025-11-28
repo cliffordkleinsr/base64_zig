@@ -1,5 +1,6 @@
 # Introduction
-`Base64` is an encoding system which translates binary data to text.A big chunk of the web uses `base64` to deliver binary data to systems that can only read text data.
+`Base64` is an encoding system which translates binary data to text.A big chunk of the web uses `base64` to deliver binary data to systems that can only read text data. 
+>The logic for our `base64` algorithm can be found in the [root.zig](https://github.com/cliffordkleinsr/base64_zig/blob/main/src/root.zig)
 
 ## Checklist
 But how exactly does the algorithm behind the `base64` encoding work?
